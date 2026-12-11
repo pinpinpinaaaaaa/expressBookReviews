@@ -111,3 +111,14 @@ module.exports.getAllBooks = getAllBooks;
 module.exports.getBookByISBN = getBookByISBN;
 module.exports.getBooksByAuthor = getBooksByAuthor;
 module.exports.getBooksByTitle = getBooksByTitle;
+
+const runTask10 = async () => {
+  console.log(await getAllBooks());
+  console.log(await getBookByISBN("1"));
+  console.log(await getBooksByAuthor("Jane Austen"));
+  console.log(await getBooksByTitle("Pride and Prejudice"));
+};
+
+if (require.main === module) {
+  runTask10();
+}
